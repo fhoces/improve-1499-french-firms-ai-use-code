@@ -1,0 +1,4 @@
+Table 3, average marginal effect of log employment with the ICT controls
+Model 6 (AI developer): 0.00921 (0.00150) ***  N = 8334
+Model 4 (AI buyer):     0.01140 (0.00429) ***  N = 8334
+Inputs: the files in fake

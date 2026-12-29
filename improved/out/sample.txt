@@ -1,0 +1,4 @@
+9204	survey firms
+8893	matched to balance sheets by Siren
+8641	every Equation 1 variable present (employment > 0, age > 0)
+8334	positive value added and employment in 2019 and in the initial year

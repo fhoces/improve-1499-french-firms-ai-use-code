@@ -1,0 +1,3 @@
+PASSED	same N in all six models (Table 3 prints one N)	ours [8334]	target one value
+PASSED	no fixed-effect dummy dropped for perfect prediction	ours none	target none
+PASSED	weighted shares of users, buyers, developers in the sample	ours 0.1219 0.1006 0.0306	target buyers + developers >= users

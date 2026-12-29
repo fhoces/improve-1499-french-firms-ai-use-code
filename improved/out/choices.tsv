@@ -1,0 +1,20 @@
+choice	value	status	place in the paper
+model	probit	default	Equation 1, page 11; Table 3 title: marginal effects from probit regressions
+year_size	2018	default	"Equation 2 writes Log Size i,2018 ""as in equation 1""; AI use refers to 2018 (page 7)"
+age_offset	0	default	Equation 1: logarithm of age; Figure 3 has an age class 0-5; not stated how age 0 is treated
+sample	common	default	Tables 3 and 4 print the same N, 8,268, of about 9,000 firms (pages 7, 12, 15); the drop is not explained
+clusters	stratum	default	Table 3 note: robust standard errors clustered at the sampling strata level
+weights	survey	default	page 8: all regressions weighted with the survey's probability weights
+ame_dummies	derivative	default	page 12: average marginal effects; how 0/1 regressors are treated is not stated
+fast_broadband	top_class	default	footnote 8 and page 8: 100 Mbit/s or more; firms without fixed broadband set to 0 (not stated)
+ecommerce	web_or_edi	default	page 7: e-commerce counted as one of three business technologies (0 to 3); its survey items are not named
+buyer and developer	buyer = AI user whose AI came from an external provider (off the shelf or customised); developer = AI user whose AI was developed in house; a firm can be both; non-users are 0 on both	fixed	page 7; footnote 11
+blank answers	a blank answer to a question asked of everyone is missing, and the firm leaves the sample	fixed	not stated
+blank source of AI	for an AI user, buyer is missing when neither external item is yes and one is blank, developer is missing when the in-house item is blank; such a firm leaves the sample of all six models (one sample for all models)	fixed	not stated; Table 3 prints one N for all six models
+initial year	the initial year is 2011, or the year of creation when later; a firm with no accounts in that exact year leaves the common sample (no later year stands in)	fixed	Equation 2 and footnotes 13 and 14 (words of the paper)
+industry	A38 code from the 2-digit NACE code, through the standard NACE Rev. 2 A*38 grouping in nace2_to_a38.tsv (the same 38 groups as OECD STAN A38 on ISIC Rev. 4 at two digits); the ten macro-sectors of Table A.2 serve the shares of Figure 1, not the fixed effects	fixed	footnote 12 (its link is dead); Table A.2
+region	region code of the survey file	fixed	footnote 12
+base levels	first industry and first region in sort order are the omitted levels (does not change any marginal effect)	fixed	not stated
+perfect prediction	Stata's rule: a fixed-effect dummy that predicts the outcome perfectly is dropped with its observations; N reported per model. Not checked: the omitted (base) level of each fixed effect and the 0/1 ICT regressors; if one of them predicts perfectly the probit stops with 'did not converge' (Stata's handling of that case was not verified)	fixed	Table 3 prints N = 8,268 in all six models
+AME variance	delta method, covariates held fixed, clustered variance of the probit with G/(G-1)	fixed	Table 3 note
+stars	two-sided normal p-values: *** < 0.01, ** < 0.05, * < 0.1	fixed	Table 3 note

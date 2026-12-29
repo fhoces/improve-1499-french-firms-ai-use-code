@@ -1,0 +1,5 @@
+file	public address	date	sha256
+nace2_to_a38.tsv	typed by the census project from the standard NACE Rev. 2 A*38 aggregation (Eurostat, NACE Rev. 2, 2008; the same 38 groups as OECD STAN A38); the OECD file the paper links answered 404 on 2026-12-28	2026-12-28	9caee9d945687442574c98f8cfbd58adaf7c1eb5e12e84f7cf70ffed21aeb5e9
+columns.tsv	written by the census project: role of each column, with names used by the made-up files; to be replaced by the real names	2026-12-28	ca4766c38c5e0ca9d50f76052e9c32e92edce22aeb5aa26b647a3ebe07dcead1
+tic2019.csv	not public: INSEE ICT survey 2019 (Enquete TIC entreprises), https://doi.org/10.34724/CASD.49.3251.V1, through CASD with approval of the Comite du secret statistique	not obtained	
+fare_2011_2019.csv	not public: FARE company accounts, https://doi.org/10.34724/CASD.42.3654.V1 (one year shown there; the paper uses 2011 to 2019), through CASD with approval of the Comite du secret statistique	not obtained	

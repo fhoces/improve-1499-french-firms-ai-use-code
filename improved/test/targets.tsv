@@ -1,0 +1,16 @@
+model	term	what	value	place
+6	log_emp	ame	0.00419	Table 3, Model 6, page 12
+6	log_emp	se	0.00175	Table 3, Model 6, page 12
+6	log_emp	stars	**	Table 3, Model 6, page 12
+4	log_emp	ame	-0.00359	Table 3, Model 4, page 12
+4	log_emp	se	0.00409	Table 3, Model 4, page 12
+4	log_emp	stars	none	Table 3, Model 4, page 12
+5	log_emp	ame	0.0120	Table 3, Model 5, page 12
+3	log_emp	ame	0.00659	Table 3, Model 3, page 12
+1	log_emp	ame	0.0142	Table 3, Model 1, page 12
+2	log_emp	ame	-0.00165	Table 3, Model 2, page 12
+6	log_age	ame	-0.0118	Table 3, Model 6, page 12
+6		n	8268	Table 3, all models, page 12
+4		n	8268	Table 3, all models, page 12
+6	log_emp	fit	0.191	Table 3, Model 6, pseudo R2, page 12
+4	log_emp	fit	0.0260	Table 3, Model 4, pseudo R2, page 12

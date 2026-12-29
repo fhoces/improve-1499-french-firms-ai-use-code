@@ -1,0 +1,29 @@
+file	role	column	note
+survey	siren	siren	Siren code, 9 characters, read as text
+survey	stratum	strate	sampling stratum
+survey	weight	poids	probability weight of the survey
+survey	nace2	ape_nace2	2-digit NACE Rev. 2 code of the main activity
+survey	region	reg	region code
+survey	ai_use	ia_utilise	used software or equipment with AI in 2018 (footnote 6)
+survey	ai_src_inhouse	ia_dev_interne	AI developed by own staff (asked of AI users only)
+survey	ai_src_offshelf	ia_ext_standard	AI from an external provider, off the shelf (asked of AI users only)
+survey	ai_src_custom	ia_ext_adapte	AI from an external provider, customised (asked of AI users only)
+survey	erp	erp	uses ERP software
+survey	crm	crm	uses CRM software
+survey	esale_web	vente_web	sold through a website or app in 2018
+survey	esale_edi	vente_edi	sold through EDI in 2018
+survey	broadband_fixed	haut_debit_fixe	has a fixed broadband connection
+survey	broadband_speed	debit_classe	speed class of the fastest fixed connection (asked if fixed broadband)
+survey	ict_spec	specialistes_tic	employs ICT specialists
+survey	ict_train	formation_tic_non_spec	ICT training for staff who are not ICT specialists
+balance	siren	siren	Siren code, 9 characters, read as text
+balance	year	annee	accounting year
+balance	employment	effectif	employment
+balance	value_added	va_reelle	value added, real terms
+balance	sales	ca_reel	sales, real terms (not used in Table 3)
+balance	creation_year	annee_creation	year of creation of the firm
+code	yes	1	answer code for yes
+code	no	2	answer code for no
+code	speed_fast	5	speed class code for 100 Mbit/s or more (footnote 8)
+file	survey	tic2019.csv	file name of the survey file
+file	balance	fare_2011_2019.csv	file name of the balance-sheet panel

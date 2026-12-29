@@ -1,0 +1,13 @@
+Tests on made-up files (test/make_fake.py, seed 1499). No number here is a number of the study.
+PASSED	T1 analysis file equals truth	8334 firms, largest difference 1.78e-15
+PASSED	T2 probit AMEs and SEs equal statsmodels on truth	largest AME gap 1.11e-11, largest relative SE gap 1.59e-06
+PASSED	T3 linear probability switch equals statsmodels WLS on truth	largest AME gap 7.84e-16, largest relative SE gap 3.86e-14
+PASSED	T4 perfect prediction: CB dropped in Models 5-6 only, estimate equals statsmodels without CB	N by model [8334, 8334, 8334, 8334, 8191, 8191], CB firms 143, dropped ['industry_CB'], AME gap 6.9e-12
+PASSED	T5 run_all: 0 on good files, 2 on a missing file, targets pass on own rounding, fail when 3% off	exit codes 0, 2, 0, 1
+CAUGHT	planted (a) no weights	T1 passed (8334 firms, largest difference 1.78e-15); T2 FAILED (largest AME gap 2.78e-02, largest relative SE gap 5.25e-01)
+CAUGHT	planted (b) buyer = external and not in house	T1 FAILED (8334 firms, largest difference 1.00e+00); T2 FAILED (largest AME gap 9.89e-03, largest relative SE gap 1.75e-01)
+CAUGHT	planted (c) size from 2019 instead of 2018	T1 FAILED (firms: ours 8369, truth 8334); T2 FAILED (largest AME gap 1.77e-03, largest relative SE gap 1.07e-01)
+CAUGHT	planted (d) fast broadband from the 30 Mbit/s class	T1 FAILED (8334 firms, largest difference 1.00e+00); T2 FAILED (largest AME gap 2.09e-02, largest relative SE gap 3.87e-01)
+CAUGHT	planted (e) web and EDI counted as two technologies	T1 FAILED (8334 firms, largest difference 1.00e+00); T2 FAILED (largest AME gap 2.32e-03, largest relative SE gap 6.83e-02)
+CAUGHT	planted (f) clusters by industry instead of stratum	T1 FAILED (stratum differs); T2 FAILED (largest AME gap 1.11e-11, largest relative SE gap 4.50e-01)
+CAUGHT	planted (g) Siren read as a number in the balance sheets	run stopped: balance sheets: Siren codes must be 9 digits as text

@@ -1,0 +1,10 @@
+switch	default	alternatives	place in the paper
+model	probit	lpm	Equation 1, page 11; Table 3 title: marginal effects from probit regressions
+year_size	2018	2019	Equation 2 writes Log Size i,2018 "as in equation 1"; AI use refers to 2018 (page 7)
+age_offset	0	1	Equation 1: logarithm of age; Figure 3 has an age class 0-5; not stated how age 0 is treated
+sample	common	own	Tables 3 and 4 print the same N, 8,268, of about 9,000 firms (pages 7, 12, 15); the drop is not explained
+clusters	stratum	none	Table 3 note: robust standard errors clustered at the sampling strata level
+weights	survey	none	page 8: all regressions weighted with the survey's probability weights
+ame_dummies	derivative	discrete	page 12: average marginal effects; how 0/1 regressors are treated is not stated
+fast_broadband	top_class	from_30	footnote 8 and page 8: 100 Mbit/s or more; firms without fixed broadband set to 0 (not stated)
+ecommerce	web_or_edi	web_only	page 7: e-commerce counted as one of three business technologies (0 to 3); its survey items are not named

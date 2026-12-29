@@ -1,0 +1,13 @@
+__pycache__/
+*.pdf
+*.zip
+*.csv
+*.dta
+*.parquet
+.DS_Store
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+!improved/inputs/README.txt
+!improved/inputs/columns.tsv
+!improved/inputs/nace2_to_a38.tsv
+improved/fake/
