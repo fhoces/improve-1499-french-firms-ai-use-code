@@ -5,8 +5,8 @@
 | Study | AI Users Are Not All Alike: The Characteristics of French Firms Buying and Developing AI |
 | Authors | Flavio Calvino and Luca Fontanelli, 2024 |
 | Version used | CESifo Working Paper 11466, November 2024, https://econpapers.repec.org/RePEc:ces:ceswps:_11466 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code for the chain from the two record files to Table 3, written from the paper; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code for the chain from the two record files to Table 3, written from the paper; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 6.17 dollars at API list prices: 2.73 for the searches, the code and its checks and 3.44 for the second check and this repository |
